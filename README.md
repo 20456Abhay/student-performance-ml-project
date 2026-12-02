@@ -98,7 +98,7 @@ The app is configured for **AWS Elastic Beanstalk**:
 
 ## Related Repository
 
-A Docker + GitHub Actions CI/CD version of this project, deploying to AWS ECR and EC2, is in [AWS-CI-CD-Projects]([https://github.com/Z0ROOOO/AWS-CI-CD-Projects](https://github.com/20456Abhay/AWS-CI-CD-Projects)).
+A Docker + GitHub Actions CI/CD version of this project, deploying to AWS ECR and EC2, is in [AWS-CI-CD-Projects](https://github.com/Z0ROOOO/AWS-CI-CD-Projects).
 
 ## Author
 
