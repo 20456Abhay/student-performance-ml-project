@@ -95,15 +95,12 @@ The app is configured for **AWS Elastic Beanstalk**:
 - `.ebextensions/python.config` points Elastic Beanstalk at `application:application`.
 - `req.txt` lists the dependencies installed on the environment.
 
-## Screenshots
-
-_Add screenshots here: the prediction form and an example prediction._
 
 ## Related Repository
 
-A Docker + GitHub Actions CI/CD version of this project, deploying to AWS ECR and EC2, is in [AWS-CI-CD-Projects](https://github.com/Z0ROOOO/AWS-CI-CD-Projects).
+A Docker + GitHub Actions CI/CD version of this project, deploying to AWS ECR and EC2, is in [AWS-CI-CD-Projects]([https://github.com/Z0ROOOO/AWS-CI-CD-Projects](https://github.com/20456Abhay/AWS-CI-CD-Projects)).
 
 ## Author
 
 **Abhay Singh**
-GitHub: [Z0ROOOO](https://github.com/Z0ROOOO)
+GitHub: [20456Abhay](https://github.com/20456Abhay)
